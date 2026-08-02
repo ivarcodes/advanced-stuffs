@@ -107,3 +107,27 @@
 
 ## 🏁 Finish Line
 A TypeScript API with typed env, validated inputs, one error handler, request IDs in every log, and tests proving it — **the backbone every production service needs.**
+
+---
+
+## 📚 Learning Backlog (Next Topics)
+
+### Core
+- [ ] Caching patterns — cache-aside, TTL, invalidation (via Redis)
+- [ ] Rate limiting — token bucket vs sliding window, in JS
+- [ ] Queueing + worker pattern — producer–consumer, retries, dead-letter
+- [ ] Horizontal scaling — stateless design, multi-process behind a load balancer
+
+### Design Patterns
+- [ ] Repository pattern — separate DB access from controllers
+- [ ] Middleware / chain-of-responsibility
+- [ ] Circuit breaker — fail gracefully on external calls
+
+### Performance
+- [ ] Indexing & query optimization — `EXPLAIN`, then write the fix
+- [ ] Backpressure & Node streams — big payloads
+- [ ] DB connection pooling — what happens when `max` is exhausted
+
+### Operability
+- [ ] Graceful shutdown — drain requests, close pools, SIGTERM
+- [ ] Observability — structured logs + metrics + request tracing
