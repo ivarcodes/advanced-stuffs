@@ -7,9 +7,9 @@
 ---
 
 ## 🐣 Level 1 · Fundamentals
-- [ ] JSX, components, props, composition
-- [ ] State & events — `useState`, handlers, controlled components
-- [ ] Lists & conditional rendering (keys, short-circuit)
+- [x] JSX, components, props, composition
+- [x] State & events — `useState`, handlers, controlled components
+- [x] Lists & conditional rendering (keys, short-circuit)
 - [ ] Forms — controlled vs uncontrolled, form validation
 - [ ] Lifting state up & props drilling
 
@@ -19,17 +19,17 @@
 - [ ] `useEffect` — lifecycle, cleanup, deps array (and its footguns)
 - [ ] `useRef` — DOM refs & mutable values
 - [ ] `useMemo` / `useCallback` — when they actually matter
-- [ ] `useContext` — global state the simple way
+- [x] `useContext` — global state the simple way
 - [ ] Custom hooks — extract & reuse logic
 
 ---
 
 ## 🏃 Level 3 · Building Real Apps
-- [ ] Data fetching — `fetch`/`axios`, loading/error states
-- [ ] React Router — routes, params, nested routes, navigation
-- [ ] Styling — Tailwind / CSS modules / styled-components
+- [x] Data fetching — `fetch`/`axios`, loading/error states
+- [x] React Router — routes, params, nested routes, navigation
+- [x] Styling — Tailwind / CSS modules / styled-components
 - [ ] State management — Zustand (or Redux Toolkit)
-- [ ] Server state — TanStack Query (caching, refetch, optimistic updates)
+- [x] Server state — TanStack Query (caching, refetch, optimistic updates)
 - [ ] Error boundaries & fallback UI
 
 ---

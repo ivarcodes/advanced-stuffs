@@ -33,19 +33,19 @@
 ### 🕙 Block 1 · `10:00 – 11:30` — TypeScript Setup + Migration
 **Goal:** Get the whole app running on TS.
 
-- [ ] Install `typescript`, `@types/*`, `tsx`
-- [ ] Configure `tsconfig.json` — **strict mode**
-- [ ] Migrate all `.js` → `.ts` (fix imports/exports)
-- [ ] `npm run dev` working with `tsx watch`
+- [x] Install `typescript`, `@types/*`, `tsx`
+- [x] Configure `tsconfig.json` — **strict mode**
+- [x] Migrate all `.js` → `.ts` (fix imports/exports)
+- [x] `npm run dev` working with `tsx watch`
 
 ---
 
 ### 🕚 Block 2 · `11:30 – 1:30` — Strict Typing Core
 **Goal:** No more `any` on our watch.
 
-- [ ] Typed `config.ts` (env variables, no surprises)
-- [ ] Prisma-generated types on all DB queries
-- [ ] Type every Express `req`, `res`, `next`
+- [x] Typed `config.ts` (env variables, no surprises)
+- [x] Prisma-generated types on all DB queries
+- [x] Type every Express `req`, `res`, `next`
 
 ---
 
@@ -56,7 +56,7 @@
 ### 🕝 Block 3 · `2:15 – 3:45` — Zod Validation Layer
 **Goal:** Input validation that can't be bypassed.
 
-- [ ] Install `zod`
+- [x] Install `zod`
 - [ ] Schemas for all request bodies + query params
 - [ ] Reusable `validate` middleware
 - [ ] Delete manual `if (!xyz)` checks → middleware
@@ -79,7 +79,7 @@
 ### 🕠 Block 5 · `5:30 – 6:30` — Structured Logging
 **Goal:** Trace any request from entry to exit.
 
-- [ ] Add `pino` or `winston`
+- [x] Add `pino` or `winston`
 - [ ] Per-request `requestId` (`crypto.randomUUID()`)
 - [ ] Error logs with stack + metadata
 
